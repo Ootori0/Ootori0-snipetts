@@ -5,6 +5,7 @@
     "isFileTemplate": true,
     "description": "Atcoder用テンプレ",
     "body": [
+      "//出典:https://github.com/Ootori0/Ootori0-snipetts",
       "#include <bits/stdc++.h>",
       "#if __has_include(<atcoder/all>)",
       "#include <atcoder/all>",
